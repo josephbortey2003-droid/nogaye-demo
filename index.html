@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Nogaye African Hair Braiding | Knotless, Box Braids &amp; Twists in Louisville, KY</title>
+<meta name="description" content="Nogaye African Hair Braiding, Louisville KY. Knotless and box braids, twists, curly ends and colour. Fast, neat and gentle on your edges. 4.9 stars from 173 Google reviews. Open every day, weekends from 7am.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+/* Nogaye, Louisville KY. No logo or shop colours exist (home studio), so the brand comes from HER WORK:
+   espresso + honey/copper, the braid colours she does most. Portfolio-first rule (vibe-coding-playbook):
+   hero = slowly scrolling "work wall" of her photos; filterable lookbook with lightbox and "+ add to booking";
+   booking = picked looks + own picture + help me choose. Proof section = the 3 things 170+ reviews repeat. */
+:root {
+  --esp: #241812; --esp2: #33241b; --honey: #e0a458; --honey-d: #c9873a; --copper: #b2643a; --cream: #f8f1e7; --paper: #fffaf3;
+  --ink: #1d1410; --mute: #6f6259; --line: #eadccb;
+  --head: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif; --body: "Outfit", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17.5px/1.6 var(--body); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--honey); outline-offset: 3px; }
+section[id] { scroll-margin-top: 74px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { margin: 0; font-family: var(--head); font-weight: 800; line-height: 1.02; letter-spacing: -.02em; }
+.demo { background: #120b08; color: #d8c6b3; font-size: 13px; text-align: center; padding: 7px 12px; }
+.go { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 700 16px/1 var(--body); padding: 17px 24px; border-radius: 14px; background: var(--honey); color: var(--esp); text-decoration: none; border: 0; cursor: pointer; transition: background .15s, transform .15s; }
+.go:hover { background: var(--honey-d); transform: translateY(-1px); }
+.go svg { width: 19px; height: 19px; flex: none; }
+.ghost { display: inline-flex; align-items: center; font: 600 16px/1 var(--body); padding: 17px 6px; color: #f3e6d6; text-decoration: none; border-bottom: 1px solid rgba(243,230,214,.4); }
+.tag { display: inline-block; font: 600 13px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--copper); margin-bottom: 14px; }
+
+header.top { position: sticky; top: 0; z-index: 40; background: var(--esp); color: #f3e6d6; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 12px; }
+.logo { text-decoration: none; line-height: 1; }
+.logo b { display: block; font: 800 27px/1 var(--head); letter-spacing: -.02em; color: #fff; }
+.logo b span { color: var(--honey); }
+.logo small { display: block; font: 500 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: #bfa991; margin-top: 4px; }
+.top nav { display: flex; align-items: center; gap: 26px; font: 500 15.5px/1 var(--body); }
+.top nav a { text-decoration: none; color: #eadbc8; }
+.top nav a:hover { color: var(--honey); }
+.top nav .go { padding: 12px 18px; font-size: 15px; color: var(--esp); }
+.ham { display: none; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.18); background: transparent; color: #f3e6d6; font: 600 15px/1 var(--body); cursor: pointer; }
+.ham i { display: grid; gap: 4px; } .ham i b { display: block; width: 17px; height: 2px; background: currentColor; }
+.panel { display: none; position: fixed; left: 0; right: 0; z-index: 45; background: var(--esp); border-top: 1px solid rgba(255,255,255,.08); padding: 6px 0 14px; }
+.panel.open { display: block; }
+.panel a { display: block; padding: 15px 22px; font: 800 26px/1 var(--head); color: #f3e6d6; text-decoration: none; }
+.panel a:last-child { color: var(--honey); }
+.shade { display: none; position: fixed; inset: 0; z-index: 35; background: rgba(18,11,8,.5); }
+.shade.open { display: block; }
+
+/* hero + work wall */
+.hero { background: var(--esp); color: #f3e6d6; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; min-height: 640px; }
+.hero .copy { padding-block: 56px; }
+.rating { display: inline-flex; align-items: center; gap: 10px; font: 600 15px/1 var(--body); color: #eadbc8; background: var(--esp2); padding: 10px 14px; border-radius: 12px; margin-bottom: 22px; }
+.rating b { color: var(--honey); letter-spacing: 2px; }
+.hero h1 { font-size: clamp(46px, 6vw, 84px); color: #fff; }
+.hero h1 em { font-style: normal; color: var(--honey); }
+.hero p { font-size: 19px; color: #d3c2ae; max-width: 40ch; margin: 22px 0 28px; }
+.hero .btns { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+.wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; height: 640px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent); }
+.col { display: flex; flex-direction: column; gap: 12px; animation: up 60s linear infinite; }
+.col:nth-child(2) { animation-duration: 75s; animation-direction: reverse; }
+.col:nth-child(3) { animation-duration: 66s; }
+.col img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; }
+@keyframes up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+
+section { padding-block: clamp(60px, 8vw, 104px); }
+.head2 { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 18px; margin-bottom: 30px; }
+.head2 h2 { font-size: clamp(36px, 4.8vw, 60px); max-width: 15ch; }
+.head2 p { margin: 0; color: var(--mute); max-width: 40ch; }
+
+/* proof */
+.proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.pf { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px; min-width: 0; }
+.pf .num { font: 800 54px/1 var(--head); color: var(--copper); letter-spacing: -.03em; }
+.pf h3 { font-size: 26px; margin: 12px 0 10px; }
+.pf q { display: block; color: var(--mute); font-size: 16.5px; quotes: none; }
+.pf q::before { content: "“"; } .pf q::after { content: "”"; }
+
+/* lookbook */
+.looks { background: var(--paper); border-block: 1px solid var(--line); }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+.filters button { font: 600 15px/1 var(--body); padding: 12px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--cream); color: var(--ink); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--esp); color: #fff; border-color: var(--esp); }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.lk { position: relative; border-radius: 14px; overflow: hidden; background: var(--line); min-width: 0; }
+.lk[hidden] { display: none; }
+.lk .open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.lk img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.lk .cap { z-index: 1; position: absolute; left: 10px; bottom: 10px; right: 58px; color: #fff; font: 600 14px/1.25 var(--body); text-shadow: 0 1px 8px rgba(0,0,0,.6); pointer-events: none; }
+.lk::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgba(18,11,8,.6)); pointer-events: none; }
+.add { position: absolute; right: 10px; bottom: 10px; z-index: 1; width: 42px; height: 42px; border-radius: 12px; border: 0; background: var(--honey); color: var(--esp); font: 800 24px/1 var(--head); cursor: pointer; }
+.add[aria-pressed="true"] { background: #fff; }
+.add[aria-pressed="true"]::before { content: "✓"; font-size: 20px; } .add[aria-pressed="true"] span { display: none; }
+
+.lb { position: fixed; inset: 0; z-index: 60; background: rgba(18,11,8,.9); display: grid; place-items: center; padding: 16px; }
+.lb[hidden] { display: none; }
+.lbin { position: relative; width: 100%; max-width: 520px; }
+.lbin img { width: 100%; max-height: 74vh; object-fit: contain; border-radius: 14px; background: #000; }
+.lbx { position: absolute; top: -14px; right: -6px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; font: 700 26px/1 var(--body); cursor: pointer; z-index: 1; }
+.lbbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: #fff; flex-wrap: wrap; }
+.lbbar b { font: 800 22px/1.1 var(--head); }
+
+/* booking */
+.book .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: 44px; align-items: start; }
+.book h2 { font-size: clamp(36px, 4.6vw, 58px); margin-bottom: 14px; }
+.book .side p { color: var(--mute); }
+.know { margin-top: 24px; display: grid; gap: 12px; }
+.know div { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.know b { display: block; font: 800 17px/1.2 var(--head); margin-bottom: 4px; }
+.know span { color: var(--mute); font-size: 16px; }
+form.bk { background: var(--esp); color: #f3e6d6; border-radius: 20px; padding: 28px; min-width: 0; }
+.tray { display: flex; gap: 8px; flex-wrap: wrap; min-height: 64px; align-items: center; background: var(--esp2); border-radius: 14px; padding: 10px; margin-bottom: 16px; }
+.tray .empty { color: #bfa991; font-size: 15px; padding: 0 6px; }
+.tray .chip { position: relative; }
+.tray .chip img { width: 56px; height: 70px; object-fit: cover; border-radius: 8px; }
+.tray .chip button { position: absolute; top: -6px; right: -6px; width: 24px; height: 24px; border-radius: 50%; border: 0; background: #fff; font: 700 15px/1 var(--body); cursor: pointer; }
+.chk { display: flex; gap: 10px; align-items: center; font: 500 16px/1.3 var(--body); margin-bottom: 10px; }
+.chk input { width: 20px; height: 20px; accent-color: var(--honey); flex: none; }
+.fld { display: grid; gap: 7px; font: 600 15px/1.2 var(--body); margin: 14px 0 0; min-width: 0; }
+.fld input, .fld select, .fld textarea { font: 400 17px/1.4 var(--body); padding: 13px 14px; border: 1px solid #4a3628; border-radius: 12px; background: #2d2018; color: #fff; width: 100%; }
+.fld textarea { min-height: 80px; resize: vertical; }
+.fld input:focus, .fld select:focus, .fld textarea:focus { outline: 2px solid var(--honey); border-color: var(--honey); }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.err { display: none; color: #ffb38a; font: 600 15px/1.4 var(--body); margin: 12px 0 0; }
+.err.show { display: block; }
+form.bk .go { width: 100%; margin-top: 18px; }
+
+footer { background: #120b08; color: #bfa991; text-align: center; padding-block: 36px 110px; font-size: 15.5px; }
+footer b { display: block; font: 800 30px/1 var(--head); color: #fff; margin-bottom: 10px; }
+footer b span { color: var(--honey); }
+footer a { color: #fff; white-space: nowrap; }
+.bar { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: none; gap: 8px; }
+.bar a { flex: 1; display: flex; align-items: center; justify-content: center; text-decoration: none; font: 700 16px/1 var(--body); padding: 16px 10px; border-radius: 14px; box-shadow: 0 10px 24px rgba(18,11,8,.35); }
+.bar .c { background: var(--esp); color: #fff; } .bar .b { background: var(--honey); color: var(--esp); }
+.bar .b em { font-style: normal; }
+.rv { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.rv.in { opacity: 1; transform: none; }
+
+@media (max-width: 1000px) {
+  .top nav { display: none; } .ham { display: inline-flex; }
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 0; }
+  .hero .copy { padding-block: 44px 28px; }
+  .wall { height: auto; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 36px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .col { flex-direction: row; animation-name: side; width: max-content; }
+  .col img { width: 150px; }
+  .col:nth-child(3) { display: none; }
+  .proof { grid-template-columns: minmax(0, 1fr); }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .book .wrap { grid-template-columns: minmax(0, 1fr); }
+}
+@keyframes side { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (max-width: 640px) {
+  .logo b { font-size: 24px; } .logo small { display: none; }
+  .hero h1 { font-size: 44px; } .hero p { font-size: 17.5px; }
+  .hero .btns .go { flex: 1 1 100%; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding-inline: 20px; scrollbar-width: none; }
+  .filters button { flex: none; }
+  .duo { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  form.bk { padding: 20px 16px; }
+  .bar { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .col { animation: none !important; } .rv { opacity: 1; transform: none; } html { scroll-behavior: auto; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.1 5.1 0 001.1 2.7 11.7 11.7 0 004.5 4c1.7.7 2.3.7 3.1.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
+</defs></svg>
+
+<div class="demo">Demo website made for Nogaye African Hair Braiding.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Nogaye African Hair Braiding home"><b>Nogaye<span>.</span></b><small>African Hair Braiding · Louisville</small></a>
+  <nav aria-label="Primary"><a href="#why">Why Nogaye</a><a href="#looks">Lookbook</a><a href="#book">Hours</a><a class="go" href="#book">Book my braids</a></nav>
+  <button class="ham" type="button" id="ham" aria-expanded="false" aria-controls="panel"><i><b></b><b></b><b></b></i>Menu</button>
+</div></header>
+<div class="shade" id="shade"></div>
+<nav class="panel" id="panel" aria-label="Menu"><a href="#why">Why Nogaye</a><a href="#looks">Lookbook</a><a href="#book">Hours &amp; info</a><a href="#book">Book my braids</a></nav>
+
+<div class="hero" id="top"><div class="wrap">
+  <div class="copy">
+    <div class="rating rv"><b>★★★★★</b>4.9 · 173 Google reviews</div>
+    <h1 class="rv">Fast, neat braids. <em>Zero tension.</em></h1>
+    <p class="rv">Knotless, box braids, twists and curly ends in Louisville. Clients say the same thing again and again: done in a few hours, gentle on your edges, no sore scalp after.</p>
+    <div class="btns rv"><a class="go" href="#book"><svg aria-hidden="true"><use href="#wa"/></svg>Book on WhatsApp</a><a class="ghost" href="#looks">See the lookbook ↓</a></div>
+  </div>
+  <div class="wall" aria-hidden="true"><div class="col"><img src="img/t/g016.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g002.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g015.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g004.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g012.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g039.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g016.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g002.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g015.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g004.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g012.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g039.webp" alt="" width="600" height="750" loading="lazy"></div><div class="col"><img src="img/t/g000.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g032.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g025.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g013.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g040.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g001.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g000.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g032.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g025.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g013.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g040.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g001.webp" alt="" width="600" height="750" loading="lazy"></div><div class="col"><img src="img/t/g017.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g022.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g033.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g029.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g024.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g020.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g017.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g022.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g033.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g029.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g024.webp" alt="" width="600" height="750" loading="lazy"><img src="img/t/g020.webp" alt="" width="600" height="750" loading="lazy"></div></div>
+</div></div>
+
+<section id="why"><div class="wrap">
+  <div class="head2 rv"><div><span class="tag">Why clients come back</span><h2>What 170+ reviews keep saying</h2></div></div>
+  <div class="proof">
+    <div class="pf rv"><div class="num">0</div><h3>Tension, edges protected</h3><q>She braids quickly, and I have absolutely ZERO tension on my scalp afterwards.</q></div>
+    <div class="pf rv"><div class="num">3.5h</div><h3>In and out, fast</h3><q>I got medium knotless braids… she had me in and out in about 3.5 hours.</q></div>
+    <div class="pf rv"><div class="num">Kids</div><h3>Patient with tender heads</h3><q>My daughter is very tender headed and Nogaye was very understanding about this.</q></div>
+  </div>
+</div></section>
+
+<section class="looks" id="looks"><div class="wrap">
+  <div class="head2 rv"><div><span class="tag">Lookbook</span><h2>Her real work</h2></div><p>Tap a photo to see it big. Tap <b>+</b> to add it to your booking, so Nogaye sees exactly what you want.</p></div>
+  <div class="filters" role="group" aria-label="Filter styles"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="box" aria-pressed="false">Knotless &amp; box</button><button type="button" data-f="colour" aria-pressed="false">Colour</button><button type="button" data-f="curls" aria-pressed="false">Curly ends</button><button type="button" data-f="twists" aria-pressed="false">Twists</button></div>
+  <div class="grid" id="grid"><div class="lk rv" data-id="g000" data-c="box" data-cap="Large knotless, grey"><button type="button" class="open" aria-label="View Large knotless, grey"><img src="img/t/g000.webp" alt="Large knotless, grey by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Large knotless, grey</span><button type="button" class="add" data-id="g000" aria-pressed="false" aria-label="Add Large knotless, grey to booking"><span>+</span></button></div><div class="lk rv" data-id="g015" data-c="box" data-cap="Jumbo knotless"><button type="button" class="open" aria-label="View Jumbo knotless"><img src="img/t/g015.webp" alt="Jumbo knotless by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Jumbo knotless</span><button type="button" class="add" data-id="g015" aria-pressed="false" aria-label="Add Jumbo knotless to booking"><span>+</span></button></div><div class="lk rv" data-id="g001" data-c="box" data-cap="Box braids"><button type="button" class="open" aria-label="View Box braids"><img src="img/t/g001.webp" alt="Box braids by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Box braids</span><button type="button" class="add" data-id="g001" aria-pressed="false" aria-label="Add Box braids to booking"><span>+</span></button></div><div class="lk rv" data-id="g004" data-c="box" data-cap="Knotless, styled up"><button type="button" class="open" aria-label="View Knotless, styled up"><img src="img/t/g004.webp" alt="Knotless, styled up by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Knotless, styled up</span><button type="button" class="add" data-id="g004" aria-pressed="false" aria-label="Add Knotless, styled up to booking"><span>+</span></button></div><div class="lk rv" data-id="g035" data-c="box" data-cap="Small box braids"><button type="button" class="open" aria-label="View Small box braids"><img src="img/t/g035.webp" alt="Small box braids by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Small box braids</span><button type="button" class="add" data-id="g035" aria-pressed="false" aria-label="Add Small box braids to booking"><span>+</span></button></div><div class="lk rv" data-id="g038" data-c="box" data-cap="Medium box braids"><button type="button" class="open" aria-label="View Medium box braids"><img src="img/t/g038.webp" alt="Medium box braids by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Medium box braids</span><button type="button" class="add" data-id="g038" aria-pressed="false" aria-label="Add Medium box braids to booking"><span>+</span></button></div><div class="lk rv" data-id="g024" data-c="box" data-cap="Burgundy box braids"><button type="button" class="open" aria-label="View Burgundy box braids"><img src="img/t/g024.webp" alt="Burgundy box braids by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Burgundy box braids</span><button type="button" class="add" data-id="g024" aria-pressed="false" aria-label="Add Burgundy box braids to booking"><span>+</span></button></div><div class="lk rv" data-id="g033" data-c="colour" data-cap="Box braids with copper"><button type="button" class="open" aria-label="View Box braids with copper"><img src="img/t/g033.webp" alt="Box braids with copper by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Box braids with copper</span><button type="button" class="add" data-id="g033" aria-pressed="false" aria-label="Add Box braids with copper to booking"><span>+</span></button></div><div class="lk rv" data-id="g040" data-c="colour" data-cap="Copper highlights"><button type="button" class="open" aria-label="View Copper highlights"><img src="img/t/g040.webp" alt="Copper highlights by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Copper highlights</span><button type="button" class="add" data-id="g040" aria-pressed="false" aria-label="Add Copper highlights to booking"><span>+</span></button></div><div class="lk rv" data-id="g017" data-c="colour" data-cap="Ombré grey"><button type="button" class="open" aria-label="View Ombré grey"><img src="img/t/g017.webp" alt="Ombré grey by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Ombré grey</span><button type="button" class="add" data-id="g017" aria-pressed="false" aria-label="Add Ombré grey to booking"><span>+</span></button></div><div class="lk rv" data-id="g022" data-c="colour" data-cap="Honey blonde streaks"><button type="button" class="open" aria-label="View Honey blonde streaks"><img src="img/t/g022.webp" alt="Honey blonde streaks by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Honey blonde streaks</span><button type="button" class="add" data-id="g022" aria-pressed="false" aria-label="Add Honey blonde streaks to booking"><span>+</span></button></div><div class="lk rv" data-id="g020" data-c="colour" data-cap="Red peekaboo"><button type="button" class="open" aria-label="View Red peekaboo"><img src="img/t/g020.webp" alt="Red peekaboo by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Red peekaboo</span><button type="button" class="add" data-id="g020" aria-pressed="false" aria-label="Add Red peekaboo to booking"><span>+</span></button></div><div class="lk rv" data-id="g016" data-c="curls" data-cap="Curly ends, copper"><button type="button" class="open" aria-label="View Curly ends, copper"><img src="img/t/g016.webp" alt="Curly ends, copper by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Curly ends, copper</span><button type="button" class="add" data-id="g016" aria-pressed="false" aria-label="Add Curly ends, copper to booking"><span>+</span></button></div><div class="lk rv" data-id="g032" data-c="curls" data-cap="Curly ends, blonde"><button type="button" class="open" aria-label="View Curly ends, blonde"><img src="img/t/g032.webp" alt="Curly ends, blonde by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Curly ends, blonde</span><button type="button" class="add" data-id="g032" aria-pressed="false" aria-label="Add Curly ends, blonde to booking"><span>+</span></button></div><div class="lk rv" data-id="g012" data-c="curls" data-cap="Bob with curly ends"><button type="button" class="open" aria-label="View Bob with curly ends"><img src="img/t/g012.webp" alt="Bob with curly ends by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Bob with curly ends</span><button type="button" class="add" data-id="g012" aria-pressed="false" aria-label="Add Bob with curly ends to booking"><span>+</span></button></div><div class="lk rv" data-id="g025" data-c="curls" data-cap="Twists with curly ends"><button type="button" class="open" aria-label="View Twists with curly ends"><img src="img/t/g025.webp" alt="Twists with curly ends by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Twists with curly ends</span><button type="button" class="add" data-id="g025" aria-pressed="false" aria-label="Add Twists with curly ends to booking"><span>+</span></button></div><div class="lk rv" data-id="g013" data-c="curls" data-cap="Full curls"><button type="button" class="open" aria-label="View Full curls"><img src="img/t/g013.webp" alt="Full curls by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Full curls</span><button type="button" class="add" data-id="g013" aria-pressed="false" aria-label="Add Full curls to booking"><span>+</span></button></div><div class="lk rv" data-id="g002" data-c="twists" data-cap="Copper twists"><button type="button" class="open" aria-label="View Copper twists"><img src="img/t/g002.webp" alt="Copper twists by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Copper twists</span><button type="button" class="add" data-id="g002" aria-pressed="false" aria-label="Add Copper twists to booking"><span>+</span></button></div><div class="lk rv" data-id="g029" data-c="twists" data-cap="Two-tone twists"><button type="button" class="open" aria-label="View Two-tone twists"><img src="img/t/g029.webp" alt="Two-tone twists by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Two-tone twists</span><button type="button" class="add" data-id="g029" aria-pressed="false" aria-label="Add Two-tone twists to booking"><span>+</span></button></div><div class="lk rv" data-id="g039" data-c="twists" data-cap="Long twists"><button type="button" class="open" aria-label="View Long twists"><img src="img/t/g039.webp" alt="Long twists by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Long twists</span><button type="button" class="add" data-id="g039" aria-pressed="false" aria-label="Add Long twists to booking"><span>+</span></button></div><div class="lk rv" data-id="g003" data-c="box" data-cap="Micro braids"><button type="button" class="open" aria-label="View Micro braids"><img src="img/t/g003.webp" alt="Micro braids by Nogaye" width="600" height="750" loading="lazy"></button><span class="cap">Micro braids</span><button type="button" class="add" data-id="g003" aria-pressed="false" aria-label="Add Micro braids to booking"><span>+</span></button></div></div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Look" hidden><div class="lbin"><button type="button" class="lbx" id="lbx" aria-label="Close">×</button><img id="lbimg" alt=""><div class="lbbar"><b id="lbcap"></b><button type="button" class="go" id="lbadd">Add to my booking</button></div></div></div>
+
+<section class="book" id="book"><div class="wrap">
+  <div class="side">
+    <span class="tag rv">Book</span>
+    <h2 class="rv">Get your braids booked</h2>
+    <p class="rv">Pick your looks, fill this in, and WhatsApp opens with everything ready to send. Nogaye replies with the price and a time.</p>
+    <div class="know">
+      <div class="rv"><b>Hours</b><span>Mon – Fri 9am – 5pm · Sat &amp; Sun 7am – 5pm</span></div>
+      <div class="rv"><b>Where</b><span>Private studio in Louisville. The address is sent when you book.</span></div>
+      <div class="rv"><b>Last minute?</b><span>Ask anyway. Clients have been fitted in the same day and on weekends.</span></div>
+      <div class="rv"><b>Tip from clients</b><span>Come with your hair washed and blow-dried. It makes braiding quicker and more comfortable.</span></div>
+      <div class="rv"><b>Braiding hair</b><span>Tell us if you're bringing your own, and which colour.</span></div>
+    </div>
+  </div>
+  <form class="bk rv" id="bk" novalidate>
+    <div class="tray" id="tray" aria-live="polite"><span class="empty">No looks picked yet. Tap + in the lookbook.</span></div>
+    <label class="chk"><input type="checkbox" name="own"> I have my own picture to send</label>
+    <label class="chk"><input type="checkbox" name="help"> Not sure, help me choose</label>
+    <div class="duo">
+      <label class="fld"><span>Size</span><select name="size"><option>Not sure</option><option>Small</option><option>Medium</option><option>Large</option><option>Jumbo</option></select></label>
+      <label class="fld"><span>Length</span><select name="len"><option>Not sure</option><option>Shoulder</option><option>Mid-back</option><option>Waist</option><option>Below waist</option></select></label>
+    </div>
+    <div class="duo">
+      <label class="fld"><span>Your name</span><input name="name" autocomplete="name"></label>
+      <label class="fld"><span>When</span><select name="when"><option>As soon as possible</option><option>A weekday</option><option>A weekend</option></select></label>
+    </div>
+    <label class="fld"><span>Anything else (optional)</span><textarea name="note" placeholder="e.g. for my 7-year-old, tender headed, bringing my own hair"></textarea></label>
+    <p class="err" id="err" role="alert"></p>
+    <button class="go" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Send on WhatsApp</button>
+  </form>
+</div></section>
+
+<footer><b>Nogaye<span>.</span></b>African Hair Braiding · Louisville, KY · <a href="tel:+15025996572">(502) 599-6572</a><br>Mon – Fri 9 – 5 · Sat &amp; Sun 7 – 5</footer>
+<div class="bar"><a class="c" href="tel:+15025996572">Call</a><a class="b" href="#book">Book <em id="cnt"></em></a></div>
+
+<script>
+(() => {
+  const WA = '15025996572';
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .06 }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+  // menu
+  const ham = document.getElementById('ham'), panel = document.getElementById('panel'), shade = document.getElementById('shade'), head = document.querySelector('header.top');
+  const shut = () => { panel.classList.remove('open'); shade.classList.remove('open'); ham.setAttribute('aria-expanded', 'false'); };
+  ham.onclick = () => { const o = !panel.classList.contains('open'); panel.style.top = head.getBoundingClientRect().bottom + 'px'; panel.classList.toggle('open', o); shade.classList.toggle('open', o); ham.setAttribute('aria-expanded', o); };
+  shade.onclick = shut; panel.querySelectorAll('a').forEach(a => a.onclick = shut);
+  // filters
+  document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('.lk').forEach(l => { l.hidden = b.dataset.f !== 'all' && l.dataset.c !== b.dataset.f; });
+  });
+  // picked looks
+  const picked = new Map(), tray = document.getElementById('tray'), cnt = document.getElementById('cnt');
+  const render = () => {
+    tray.innerHTML = picked.size ? '' : '<span class="empty">No looks picked yet. Tap + in the lookbook.</span>';
+    picked.forEach((v, id) => { const c = document.createElement('div'); c.className = 'chip'; c.innerHTML = '<img src="img/t/' + id + '.webp" alt="' + v + '"><button type="button" aria-label="Remove ' + v + '">×</button>'; c.querySelector('button').onclick = () => toggle(id); tray.appendChild(c); });
+    document.querySelectorAll('.add').forEach(a => a.setAttribute('aria-pressed', picked.has(a.dataset.id)));
+    cnt.textContent = picked.size ? ' (' + picked.size + ')' : '';
+  };
+  const toggle = (id, force) => { const l = document.querySelector('.lk[data-id="' + id + '"]'); if (picked.has(id) && force !== true) picked.delete(id); else picked.set(id, l.dataset.cap); render(); };
+  document.querySelectorAll('.add').forEach(a => a.onclick = () => toggle(a.dataset.id));
+  // lightbox
+  const lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg'); let cur = null;
+  const close = () => { lb.hidden = true; if (cur) cur.focus(); };
+  document.querySelectorAll('.lk .open').forEach(b => b.onclick = () => { cur = b; const l = b.closest('.lk'); lbimg.src = 'img/f/' + l.dataset.id + '.webp'; lbimg.alt = l.dataset.cap; document.getElementById('lbcap').textContent = l.dataset.cap; lb.dataset.id = l.dataset.id; lb.hidden = false; document.getElementById('lbadd').focus(); });
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.getElementById('lbadd').onclick = () => { toggle(lb.dataset.id, true); close(); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!lb.hidden) close(); shut(); } });
+  // send
+  const f = document.getElementById('bk'), err = document.getElementById('err');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!f.name.value.trim()) { err.textContent = 'Please add your name.'; err.classList.add('show'); f.name.focus(); return; }
+    if (!picked.size && !f.own.checked && !f.help.checked) { err.textContent = 'Pick a look from the lookbook, or tick one of the boxes above.'; err.classList.add('show'); return; }
+    err.classList.remove('show');
+    const L = ["Hi Nogaye, I'd like to book braids.", 'Name: ' + f.name.value.trim()];
+    picked.forEach((v, id) => L.push('Look: ' + v + ' ' + new URL('img/f/' + id + '.webp', location.href).href));
+    if (f.own.checked) L.push("I'll send my own picture too.");
+    if (f.help.checked) L.push('Not sure which style, please help me choose.');
+    L.push('Size: ' + f.size.value, 'Length: ' + f.len.value, 'When: ' + f.when.value);
+    if (f.note.value.trim()) L.push('Note: ' + f.note.value.trim());
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(L.join('\n')), '_blank', 'noopener');
+  });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/nogaye-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
